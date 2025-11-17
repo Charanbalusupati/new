@@ -1,0 +1,12 @@
+*:not(path):not(svg){box-sizing:border-box;}
+:root{--bg:#ffffff;--text:#0b0b0b;--card-bg:rgba(0,0,0,0.06);--pill-bg:rgba(255,255,255,0.95);--pill-text:#111;--maxw:920px;}
+[data-theme=dark]{--bg:#0b0d10;--text:#f1f1f1;--card-bg:rgba(255,255,255,0.03);--pill-bg:rgba(0,0,0,0.55);--pill-text:#fff;}
+body{margin:0;min-height:100vh;font-family:Inter,Arial;background:var(--bg);color:var(--text);padding:28px;display:flex;justify-content:center;}
+.site{width:100%;max-width:var(--maxw);display:flex;flex-direction:column;gap:20px;align-items:center;}
+.topbar{width:100%;display:flex;justify-content:flex-end;}
+.toggle{background:var(--card-bg);border:0;padding:8px 12px;border-radius:10px;font-weight:700;color:var(--text);cursor:pointer;}
+.caption{width:100%;display:flex;justify-content:center;padding:6px 14px;}
+.pill{background:var(--pill-bg);color:var(--pill-text);font-weight:900;font-size:clamp(14px,3.2vw,22px);padding:10px 16px;border-radius:999px;max-width:95%;text-align:center;box-shadow:0 6px 18px rgba(0,0,0,0.08);}
+.image{width:100%;border-radius:12px;overflow:hidden;box-shadow:0 10px 30px rgba(0,0,0,0.12);}
+.image img{width:100%;display:block;}
+.whatsapp-btn{background:#25D366;color:white;padding:12px 20px;font-size:clamp(14px,3vw,18px);font-weight:800;border-radius:14px;text-decoration:none;box-shadow:0 8px 20px rgba(0,0,0,0.18);}
